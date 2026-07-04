@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($env:PATH)",
+      "Bash(npm --version)",
+      "PowerShell(Get-ChildItem -Recurse \"C:\\\\Users\\\\ambro\\\\OneDrive\\\\Área de Trabalho\\\\CLAUDE AI\\\\Letícia Costa site\" -File | Select-Object FullName, @{N='Size\\(KB\\)';E={[math]::Round\\($_.Length/1KB,1\\)}})",
+      "mcp__visualize__read_me",
+      "mcp__visualize__show_widget",
+      "mcp__Claude_Preview__preview_start",
+      "WebFetch(domain:www.instagram.com)",
+      "mcp__gemini-image__gemini_edit_image",
+      "mcp__magic__21st_magic_component_inspiration",
+      "Bash(rtk git *)",
+      "Bash(rtk ls *)",
+      "Bash(gh auth *)",
+      "Bash(git init *)"
+    ]
+  }
+}
